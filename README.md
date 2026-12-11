@@ -24,7 +24,7 @@ To host it, put the file on any static host:
 ```bash
 # GitHub Pages
 git clone https://github.com/Ikyletwar/dbesto-masohi.git
-# Settings → Pages → Deploy from branch → main / (root)
+# Settings → Pages → Deploy from branch → main / (root) — this site lives at the repository root, the overview at `docs/`
 ```
 
 It also runs untouched from Netlify, Cloudflare Pages, a USB stick, or a phone's local storage. There is nothing to install and nothing that phones home — the page makes no external requests except Google Fonts and the Google Maps embed.
