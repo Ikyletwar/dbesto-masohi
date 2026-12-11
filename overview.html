@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>d'BestO × d'SRUPUt Masohi — menu, harga, lokasi</title>
+<meta name="description" content="Landing page satu file untuk outlet d'BestO × d'SRUPUt di Masohi, Maluku Tengah: menu lengkap dengan harga, cerita sejak 1994, alamat di Jl. Abdullah Solissa Ampera, dan cara order lewat voucher TikTok.">
+<meta name="theme-color" content="#fbf7f0">
+<meta property="og:title" content="d'BestO × d'SRUPUt Masohi">
+<meta property="og:description" content="Jagonya rasa, kini di Masohi. Menu lengkap, harga, lokasi, dan voucher TikTok.">
+<meta property="og:image" content="https://ikyletwar.github.io/dbesto-masohi/">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --paper:#fbf7f0; --paper2:#f4ecdf; --card:#fff; --ink:#1a140f; --ink60:#6d6156;
+    --ink40:#9b8f82; --red:#cf2419; --yellow:#f5c518; --line:rgba(26,20,15,.12);
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"JetBrains Mono","SF Mono",Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:var(--red);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);background:rgba(251,247,240,.92);position:sticky;top:0;backdrop-filter:blur(8px);z-index:5}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font:650 18px var(--serif);color:var(--ink)}
+  .brand i{width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:italic 700 20px var(--serif)}
+  .brand small{display:block;font:500 9.5px var(--sans);letter-spacing:.16em;color:var(--ink40);text-transform:uppercase}
+  nav{display:flex;gap:18px;flex-wrap:wrap}
+  nav a{color:var(--ink60);font-size:14px}
+  nav a:hover{color:var(--ink);text-decoration:none}
+  nav a.on{color:var(--red);border-bottom:2px solid var(--red);padding-bottom:2px}
+  .hero{padding:clamp(56px,8vw,104px) 0 48px;border-bottom:1px solid var(--line)}
+  .kicker{font:600 11.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 18px}
+  h1{font:500 clamp(38px,6.4vw,68px)/1.03 var(--serif);letter-spacing:-.03em;margin:0 0 22px}
+  h1 em{font-style:italic;color:var(--red)}
+  .lede{font-size:19px;color:var(--ink60);max-width:640px;margin:0 0 30px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-block;padding:12px 22px;border-radius:4px;font:600 14.5px var(--sans);border:1px solid var(--line);color:var(--ink)}
+  .btn:hover{text-decoration:none;border-color:var(--ink40)}
+  .btn.red{background:var(--red);border-color:var(--red);color:#fff}
+  .btn.red:hover{background:#a9170e}
+  .btn.yellow{background:var(--yellow);border-color:var(--yellow);color:#1a140f}
+  .note{margin:22px 0 0;font-size:13.5px;color:var(--ink40)}
+  section{padding:clamp(48px,7vw,88px) 0;border-bottom:1px solid var(--line)}
+  h2{font:500 clamp(28px,4vw,40px)/1.1 var(--serif);letter-spacing:-.02em;margin:0 0 10px}
+  h2 em{font-style:italic;color:var(--red)}
+  .sub{color:var(--ink60);margin:0 0 34px;max-width:640px}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px}
+  .card .n{font:600 11px var(--mono);color:var(--red);letter-spacing:.12em;display:block;margin-bottom:10px}
+  .card h3{font:600 17px var(--sans);margin:0 0 6px}
+  .card p{margin:0;color:var(--ink60);font-size:14.5px}
+  .demo{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#000}
+  .demo img{display:block;width:100%;height:auto}
+  .demo figcaption{padding:12px 16px;background:var(--card);color:var(--ink60);font-size:13px;border-top:1px solid var(--line)}
+  figure{margin:0}
+  .cap{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:720px){.cap{grid-template-columns:1fr}}
+  .cap figure{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+  .cap img{display:block;width:100%}
+  .cap figcaption{font-size:12.5px;color:var(--ink40);padding:8px 12px;border-top:1px solid var(--line)}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  td{padding:10px 0;border-bottom:1px dotted var(--line)}
+  td:last-child{text-align:right;color:var(--red);font-weight:600;font-variant-numeric:tabular-nums}
+  .groups{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+  @media(max-width:720px){.groups{grid-template-columns:1fr}}
+  .groups h4{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink40);margin:22px 0 6px}
+  dl{display:grid;grid-template-columns:150px 1fr;gap:0;margin:0}
+  dt{padding:12px 0;border-top:1px solid var(--line);color:var(--ink40);font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+  dd{margin:0;padding:12px 0;border-top:1px solid var(--line);color:var(--ink)}
+  .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+  .flow .card{counter-increment:s}
+  .flow .card .n::before{content:counter(s,decimal-leading-zero)}
+  pre{background:#1a140f;color:#f4ecdf;border-radius:8px;padding:18px;overflow:auto;font:12.5px/1.7 var(--mono)}
+  pre b{color:#f5c518;font-weight:500}
+  footer{padding:44px 0 72px;color:var(--ink60);font-size:13.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="../index.html"><i>d</i><span>d'BestO<small>Masohi · Chicken &amp; Burger</small></span></a>
+  <nav><a href="../index.html" class="on">Beranda</a><a href="../index.html#/menu">Menu</a><a href="../index.html#/tentang">Tentang</a><a href="../index.html#/lokasi">Lokasi</a><a href="https://github.com/Ikyletwar/dbesto-masohi">GitHub</a></nav>
+</div></header>
+
+<div class="wrap hero">
+  <p class="kicker">Masohi · Maluku Tengah</p>
+  <h1>Jagonya rasa,<br><em>kini di Masohi.</em></h1>
+  <p class="lede">Penerus<i> </i>outlet d'BestO bersama d'SRUPUt di Ampera. Ayam krispi yang garingnya nagih, sadas yang bikin keringetan, sampai burger dan spaghetti — dimasak fresh setiap kali dipesan.</p>
+  <div class="btns">
+    <a class="btn red" href="../index.html#/menu">Lihat menu lengkap</a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=d%27Besto%20Masohi%20Jl.%20Abdullah%20Solissa%20Ampera">Buka di Google Maps</a>
+  </div>
+  <p class="note">Voucher TikTok = harga lebih murah, tukar barcode langsung di outlet.</p>
+</div>
+
+<section><div class="wrap">
+  <h2>Menu favorit</h2>
+  <p class="sub">Yang selalu jadi alasan buat balik lagi.</p>
+  <div class="cols">
+    <div class="card"><span class="n">AYAM</span><h3>Ayam Original — Rp9.000</h3><p>Balutan tepung krispi yang gurih, dagingnya tetap juicy sampai gigitan terakhir.</p></div>
+    <div class="card"><span class="n">AYAM</span><h3>Ayam Sadas — Rp10.500</h3><p>Sambal sadas yang pedas-gurih, paling pas disantap bareng nasi hangat.</p></div>
+    <div class="card"><span class="n">AYAM</span><h3>Ayam CLBK — Rp13.500</h3><p>Lapisan bumbu CLBK yang pekat dan wangi — favorit yang bikin nagih.</p></div>
+    <div class="card"><span class="n">BURGER</span><h3>Burger Cheese — Rp15.000</h3><p>Patty juicy, keju lumer, saus tomat-mayo, roti empuk. Simpel tapi juara.</p></div>
+    <div class="card"><span class="n">SPAGHETTI</span><h3>Spaghetti — Rp11.000</h3><p>Saus bolognese yang manis-asam, porsi pas buat teman ayam krispi.</p></div>
+    <div class="card"><span class="n">CEMILAN</span><h3>French Fries — Rp7.000</h3><p>Kentang goreng renyah di luar, lembut di dalam.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Tiga hal yang dijaga<br><em>sejak 1994.</em></h2>
+  <p class="sub">Rasa yang konsisten bukan kebetulan. Kru dilatih, bahan dipilih, dan setiap porsi dimasak dengan standar yang sama.</p>
+  <div class="cols">
+    <div class="card"><span class="n">01</span><h3>Konsistensi rasa</h3><p>Takaran bumbu dan waktu penggorengan diukur, bukan dikira-kira.</p></div>
+    <div class="card"><span class="n">02</span><h3>Bahan segar</h3><p>Ayam dimarinasi harian, sayur dan roti dipakai dalam kondisi terbaik.</p></div>
+    <div class="card"><span class="n">03</span><h3>Harga masuk akal</h3><p>Mulai Rp7.000 untuk cemilan, dan combo untuk makan bertiga.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Menu lengkap</h2>
+  <p class="sub">Harga mengikuti daftar resmi d'BestO dan bisa berbeda tipis per outlet — konfirmasi ke kasir saat memesan.</p>
+  <div class="groups">
+    <div>
+      <h4>Ayam ala carte — 22 pilihan</h4>
+      <table>
+        <tr><td>Ayam Original</td><td>Rp9.000</td></tr>
+        <tr><td>Ayam Sadas</td><td>Rp10.500</td></tr>
+        <tr><td>Ayam CLBK</td><td>Rp13.500</td></tr>
+        <tr><td>Dada</td><td>Rp12.000</td></tr>
+        <tr><td>Dada Mozzadas</td><td>Rp20.000</td></tr>
+        <tr><td>Paha Atas</td><td>Rp12.000</td></tr>
+        <tr><td>Paha Bawah</td><td>Rp10.000</td></tr>
+        <tr><td>Sayap</td><td>Rp9.000</td></tr>
+        <tr><td>Sayap Prekto</td><td>Rp13.000</td></tr>
+        <tr><td>Kunyah Small</td><td>Rp6.500</td></tr>
+        <tr><td>Kunyah Medium</td><td>Rp8.500</td></tr>
+        <tr><td>Kunyah Large</td><td>Rp11.000</td></tr>
+      </table>
+      <h4>Chicken box &amp; shake — 9 pilihan</h4>
+      <table>
+        <tr><td>Chicken Box Geprek</td><td>Rp13.500</td></tr>
+        <tr><td>Chicken Box Sadas</td><td>Rp13.500</td></tr>
+        <tr><td>Chicken Box Lada Hitam</td><td>Rp13.500</td></tr>
+        <tr><td>Extra Pedas — Medium</td><td>Rp14.500</td></tr>
+        <tr><td>Extra Pedas — Large</td><td>Rp19.500</td></tr>
+        <tr><td>Sapi Panggang — Large</td><td>Rp19.500</td></tr>
+      </table>
+    </div>
+    <div>
+      <h4>Burger — 12 pilihan</h4>
+      <table>
+        <tr><td>Hore</td><td>Rp10.000</td></tr>
+        <tr><td>Regular</td><td>Rp13.000</td></tr>
+        <tr><td>Cheese</td><td>Rp15.000</td></tr>
+        <tr><td>Honey Chicken</td><td>Rp12.500</td></tr>
+        <tr><td>Premium</td><td>Rp16.000</td></tr>
+        <tr><td>Premium Cheese BUDAS</td><td>Rp20.000</td></tr>
+      </table>
+      <h4>Paket combo — 18 pilihan</h4>
+      <table>
+        <tr><td>Combo 1</td><td>Rp17.000</td></tr>
+        <tr><td>Combo 3</td><td>Rp23.000</td></tr>
+        <tr><td>Combo CLBK 3</td><td>Rp25.000</td></tr>
+        <tr><td>Combo Double 3</td><td>Rp36.500</td></tr>
+        <tr><td>Combo Geprek 4</td><td>Rp28.500</td></tr>
+        <tr><td>Combo Kidz 4</td><td>Rp20.000</td></tr>
+      </table>
+      <h4>Minuman — 12 pilihan</h4>
+      <table>
+        <tr><td>Air Mineral 330 ml</td><td>Rp3.000</td></tr>
+        <tr><td>Teh Botol Kotak</td><td>Rp4.500</td></tr>
+        <tr><td>Lemon Tea</td><td>Rp5.500</td></tr>
+        <tr><td>Choco Float</td><td>Rp11.000</td></tr>
+        <tr><td>Apel Flazz Float</td><td>Rp13.500</td></tr>
+        <tr><td>Markisa Flazz Float</td><td>Rp13.500</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="btns" style="margin-top:30px">
+    <a class="btn red" href="../index.html#/menu">Buka daftar menu interaktif</a>
+    <a class="btn" href="../index.html#/lokasi">Lihat lokasi outlet</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Cara order online</h2>
+  <p class="sub">Warga Masohi belanja voucher d'BestO lewat TikTok: bayar di aplikasi, tukar barcode di outlet. Gak perlu antre lama, dan harganya lebih ramah.</p>
+  <div class="flow">
+    <div class="card"><span class="n"></span><h3>Buka TikTok</h3><p>Cari tag lokasi d'BestO X d'SRUPUT — Masohi atau akun @dbestomaluku.</p></div>
+    <div class="card"><span class="n"></span><h3>Pilih &amp; bayar</h3><p>Pilih paket ayam atau burger favoritmu, lalu selesaikan pembayaran di aplikasi.</p></div>
+    <div class="card"><span class="n"></span><h3>Tukar barcode</h3><p>Datang ke outlet, tunjukkan barcode ke kasir, dan makananmu disiapkan.</p></div>
+  </div>
+  <div class="btns" style="margin-top:26px">
+    <a class="btn yellow" href="https://www.tiktok.com/@dbestomaluku">Buka TikTok @dbestomaluku</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Lokasi</h2>
+  <p class="sub">Depan Terminal Binaya, Ampera. Dari terminal tinggal nyebrang. Parkir di depan, cocok buat makan cepat atau bungkus dibawa pulang.</p>
+  <dl>
+    <dt>Nama</dt><dd>d'BestO × d'SRUPUt — Masohi</dd>
+    <dt>Alamat</dt><dd>Jl. Abdullah Solissa, Ampera, Kec. Kota Masohi, Kab. Maluku Tengah, Maluku 97511</dd>
+    <dt>Patokan</dt><dd>Sebrang Terminal Binaya Masohi</dd>
+    <dt>Jam buka</dt><dd>Menyusul — konfirmasi ke outlet</dd>
+    <dt>Layanan</dt><dd>Makan di tempat · Bungkus · Voucher TikTok</dd>
+    <dt>Pembayaran</dt><dd>Tunai dan voucher TikTok</dd>
+  </dl>
+  <div class="btns" style="margin-top:26px">
+    <a class="btn red" href="https://www.google.com/maps/search/?api=1&amp;query=d%27Besto%20Masohi%20Jl.%20Abdullah%20Solissa%20Ampera">Buka rute di Google Maps</a>
+    <a class="btn" href="https://www.tiktok.com/place/d'BestO-X-d'SRUPUt---MASOHI-42203861106013038">Tag lokasi di TikTok</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Isi repo</h2>
+  <p class="sub">Satu file HTML, semua di dalamnya: CSS, JS, logo SVG, dan foto menu. Tidak ada build, tidak ada dependency, tidak ada server.</p>
+<pre><b>dbesto-masohi/</b>
+  index.html     seluruh situs: 4 rute (#/index #/menu #/tentang #/lokasi),
+                 CSS dan JS inline, gambar base64 — 8 MB, nol request luar
+  README.md      dokumentasi
+  assets/
+    demo.gif     rekaman layar singkat
+</pre>
+  <p class="note">Buka dengan klik dua kali di file-nya. Rute memakai hash, jadi back/forward browser dan bookmark per halaman berfungsi tanpa server. Bisa di-host apa saja — GitHub Pages, Netlify, USB stick.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 d'BestO × d'SRUPUt Masohi · <a href="https://github.com/Ikyletwar/dbesto-masohi">github.com/Ikyletwar/dbesto-masohi</a></span>
+  <span>Logo &amp; foto milik d'BestO. Sebagian data mengacu pada sumber publik.</span>
+</div></footer>
+
+</body>
+</html>
